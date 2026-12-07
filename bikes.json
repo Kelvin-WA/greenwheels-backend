@@ -753,7 +753,7 @@
  },
  "KMGN839A": {
   "rate": 399,
-  "weeks": 71
+  "weeks": 63
  },
  "KMGN856A": {
   "rate": 399,
@@ -920,8 +920,8 @@
   "weeks": 97
  },
  "KMGX341Y": {
-  "rate": 459,
-  "weeks": 102
+  "rate": 429,
+  "weeks": 85
  },
  "KMGX309A": {
   "rate": 429,
@@ -2121,7 +2121,7 @@
  },
  "KMHA962W": {
   "rate": 429,
-  "weeks": 103
+  "weeks": 99
  },
  "KMHA078X": {
   "rate": 429,
@@ -2456,8 +2456,8 @@
   "weeks": 98
  },
  "KMHB516N": {
-  "rate": 459,
-  "weeks": 100
+  "rate": 429,
+  "weeks": 90
  },
  "KMGR318A": {
   "rate": 399,
@@ -2537,7 +2537,7 @@
  },
  "KMGT552N": {
   "rate": 399,
-  "weeks": 80
+  "weeks": 83
  },
  "KMGT719N": {
   "rate": 399,
@@ -3653,6 +3653,198 @@
  },
  "KMHF196N": {
   "rate": 499,
+  "weeks": 104
+ },
+ "KMHB013S": {
+  "rate": 459,
+  "weeks": 100
+ },
+ "KMHB959R": {
+  "rate": 459,
+  "weeks": 101
+ },
+ "KMHB286W": {
+  "rate": 459,
+  "weeks": 103
+ },
+ "KMHB015S": {
+  "rate": 429,
+  "weeks": 98
+ },
+ "KMGP553Q": {
+  "rate": 399,
+  "weeks": 16
+ },
+ "KMHB142S": {
+  "rate": 429,
+  "weeks": 99
+ },
+ "KMGP465Q": {
+  "rate": 429,
+  "weeks": 100
+ },
+ "KMHA008X": {
+  "rate": 429,
+  "weeks": 98
+ },
+ "KMGZ214M": {
+  "rate": 399,
+  "weeks": 98
+ },
+ "KMGT261N": {
+  "rate": 399,
+  "weeks": 69
+ },
+ "KMGT768R": {
+  "rate": 399,
+  "weeks": 89
+ },
+ "KMGZ947Z": {
+  "rate": 399,
+  "weeks": 99
+ },
+ "KMGZ357Y": {
+  "rate": 429,
+  "weeks": 99
+ },
+ "KMHB081S": {
+  "rate": 429,
+  "weeks": 104
+ },
+ "KMHB100S": {
+  "rate": 459,
+  "weeks": 101
+ },
+ "KMHA828B": {
+  "rate": 399,
+  "weeks": 94
+ },
+ "KMGP079Y": {
+  "rate": 399,
+  "weeks": 40
+ },
+ "KMGT701H": {
+  "rate": 399,
+  "weeks": 99
+ },
+ "KMGT578P": {
+  "rate": 399,
+  "weeks": 74
+ },
+ "KMGT526P": {
+  "rate": 399,
+  "weeks": 74
+ },
+ "KMGT450P": {
+  "rate": 399,
+  "weeks": 79
+ },
+ "KMGT424P": {
+  "rate": 399,
+  "weeks": 75
+ },
+ "KMGT066S": {
+  "rate": 399,
+  "weeks": 82
+ },
+ "KMGP568X": {
+  "rate": 399,
+  "weeks": 21
+ },
+ "KMHD313F": {
+  "rate": 459,
+  "weeks": 100
+ },
+ "KMHB280K": {
+  "rate": 429,
+  "weeks": 100
+ },
+ "KMHC990K": {
+  "rate": 499,
+  "weeks": 99
+ },
+ "KMHD334H": {
+  "rate": 459,
+  "weeks": 104
+ },
+ "KMGZ382E": {
+  "rate": 429,
+  "weeks": 89
+ },
+ "KMHB136Z": {
+  "rate": 459,
+  "weeks": 99
+ },
+ "KMHC302P": {
+  "rate": 499,
+  "weeks": 97
+ },
+ "KMHC202N": {
+  "rate": 499,
+  "weeks": 99
+ },
+ "KMHC183N": {
+  "rate": 499,
+  "weeks": 97
+ },
+ "KMGY390N": {
+  "rate": 429,
+  "weeks": 91
+ },
+ "KMHA827B": {
+  "rate": 459,
+  "weeks": 98
+ },
+ "KMHD339H": {
+  "rate": 499,
+  "weeks": 97
+ },
+ "KMHE499B": {
+  "rate": 499,
+  "weeks": 99
+ },
+ "KMHB146Z": {
+  "rate": 459,
+  "weeks": 100
+ },
+ "KMHC551F": {
+  "rate": 459,
+  "weeks": 101
+ },
+ "KMHB431W": {
+  "rate": 459,
+  "weeks": 98
+ },
+ "KMHD790H": {
+  "rate": 499,
+  "weeks": 97
+ },
+ "KMHC194N": {
+  "rate": 499,
+  "weeks": 96
+ },
+ "KMGY187Y": {
+  "rate": 429,
+  "weeks": 95
+ },
+ "KMHD793Y": {
+  "rate": 499,
+  "weeks": 100
+ },
+ "KMHC326P": {
+  "rate": 459,
+  "weeks": 104
+ },
+ "KMHA276C": {
+  "rate": 429,
+  "weeks": 97
+ },
+ "KMHD337H": {
+  "rate": 499,
+  "weeks": 96
+ },
+ "KMHB197W": {
+  "rate": 429,
   "weeks": 104
  }
 }
